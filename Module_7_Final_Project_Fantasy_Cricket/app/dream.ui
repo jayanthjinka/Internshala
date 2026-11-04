@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>900</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Fantasy Cricket</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+
+    <item>
+     <widget class="QLabel" name="titleLabel">
+      <property name="text">
+       <string>Fantasy Cricket</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="categoryLayout">
+
+      <item>
+       <widget class="QLabel" name="categoryLabel">
+        <property name="text">
+         <string>Select Player Category:</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QComboBox" name="categoryComboBox"/>
+      </item>
+
+      <item>
+       <spacer name="categorySpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+
+     </layout>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="playersLayout">
+
+      <item>
+       <layout class="QVBoxLayout" name="availableLayout">
+
+        <item>
+         <widget class="QLabel" name="availableLabel">
+          <property name="text">
+           <string>Available Players</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QListWidget" name="availablePlayersList"/>
+        </item>
+
+       </layout>
+      </item>
+
+      <item>
+       <layout class="QVBoxLayout" name="selectedLayout">
+
+        <item>
+         <widget class="QLabel" name="selectedLabel">
+          <property name="text">
+           <string>Selected Players</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QListWidget" name="selectedPlayersList"/>
+        </item>
+
+       </layout>
+      </item>
+
+     </layout>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="playerButtonsLayout">
+
+      <item>
+       <spacer name="buttonLeftSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="addPlayerButton">
+        <property name="text">
+         <string>Add Player</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QPushButton" name="removePlayerButton">
+        <property name="text">
+         <string>Remove Player</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <spacer name="buttonRightSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+
+     </layout>
+    </item>
+
+    <item>
+     <layout class="QHBoxLayout" name="pointsLayout">
+
+      <item>
+       <widget class="QLabel" name="pointsAvailableTextLabel">
+        <property name="text">
+         <string>Points Available:</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="pointsAvailableLabel">
+        <property name="text">
+         <string>0</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <spacer name="pointsSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="pointsUsedTextLabel">
+        <property name="text">
+         <string>Points Used:</string>
+        </property>
+       </widget>
+      </item>
+
+      <item>
+       <widget class="QLabel" name="pointsUsedLabel">
+        <property name="text">
+         <string>0</string>
+        </property>
+       </widget>
+      </item>
+
+     </layout>
+    </item>
+
+   </layout>
+  </widget>
+
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>

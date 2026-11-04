@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>640</width>
+    <height>360</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Book Store</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <property name="leftMargin">
+     <number>28</number>
+    </property>
+    <property name="topMargin">
+     <number>28</number>
+    </property>
+    <property name="rightMargin">
+     <number>28</number>
+    </property>
+    <property name="bottomMargin">
+     <number>28</number>
+    </property>
+
+    <item>
+     <layout class="QGridLayout" name="priceLayout">
+
+      <item row="0" column="0">
+       <widget class="QLabel" name="bookTitleLabel">
+        <property name="text">
+         <string>Book Title:</string>
+        </property>
+       </widget>
+      </item>
+
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="bookTitleLineEdit"/>
+      </item>
+
+      <item row="0" column="2">
+       <widget class="QPushButton" name="findPriceButton">
+        <property name="text">
+         <string>Find Price</string>
+        </property>
+       </widget>
+      </item>
+
+      <item row="1" column="0">
+       <widget class="QLabel" name="priceLabel">
+        <property name="text">
+         <string>Price:</string>
+        </property>
+       </widget>
+      </item>
+
+      <item row="1" column="1" colspan="2">
+       <widget class="QLabel" name="priceValueLabel">
+        <property name="text">
+         <string>Rs. 0</string>
+        </property>
+       </widget>
+      </item>
+
+     </layout>
+    </item>
+
+    <item>
+     <widget class="QFrame" name="separatorLine">
+      <property name="frameShape">
+       <enum>QFrame::HLine</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Sunken</enum>
+      </property>
+     </widget>
+    </item>
+
+    <item>
+     <layout class="QGridLayout" name="totalLayout">
+
+      <item row="0" column="0">
+       <widget class="QLabel" name="quantityLabel">
+        <property name="text">
+         <string>Quantity:</string>
+        </property>
+       </widget>
+      </item>
+
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="quantityLineEdit"/>
+      </item>
+
+      <item row="0" column="2">
+       <widget class="QPushButton" name="findTotalButton">
+        <property name="text">
+         <string>Find Total</string>
+        </property>
+       </widget>
+      </item>
+
+      <item row="1" column="0">
+       <widget class="QLabel" name="totalLabel">
+        <property name="text">
+         <string>Total:</string>
+        </property>
+       </widget>
+      </item>
+
+      <item row="1" column="1" colspan="2">
+       <widget class="QLabel" name="totalValueLabel">
+        <property name="text">
+         <string>Rs. 0</string>
+        </property>
+       </widget>
+      </item>
+
+     </layout>
+    </item>
+
+    <item>
+     <spacer name="spacerItem">
+      <property name="orientation">
+       <enum>Qt::Vertical</enum>
+      </property>
+      <property name="sizeType">
+       <enum>QSizePolicy::Expanding</enum>
+      </property>
+      <property name="sizeHint">
+       <size>
+        <width>20</width>
+        <height>40</height>
+       </size>
+      </property>
+     </spacer>
+    </item>
+
+   </layout>
+  </widget>
+
+ </widget>
+
+ <resources/>
+ <connections/>
+</ui>
